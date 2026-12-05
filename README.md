@@ -1,6 +1,6 @@
 # Time-blind data cannot see past a quantum split's mirror image
 
-**Moki & Julio (AI-assisted)** · 2026 · version 1.0 (released 2026-12-05) · paper: [PAPER.md](PAPER.md)
+**Moki & Julio (AI-assisted)** · 2026 · version 1.0 (released 2026-12-05) · paper: [PAPER.md](PAPER.md) · DOI: [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500)
 
 ## In plain words
 
@@ -206,7 +206,7 @@ d (by semicontinuity, as in Lemma SPEC, that would give the generic statement), 
 ## How to cite
 
 Moki & Julio (2026). Time-blind data cannot see past a quantum split's mirror image: the hidden mirror
-W = conj(B)B^-1 and twin-only at two and three qubits. Version 1.0. See CITATION.cff (the DOI is added when the record is deposited).
+W = conj(B)B^-1 and twin-only at two and three qubits. Version 1.0. DOI: [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500) (all versions; v1.0 is 10.5281/zenodo.24868502). See CITATION.cff.
 
 ## License
 
