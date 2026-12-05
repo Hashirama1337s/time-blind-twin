@@ -1,6 +1,12 @@
 # Time-blind data cannot see past a quantum split's mirror image
 
-**Moki & Julio (AI-assisted)** · 2026 · version 1.0 (released 2026-12-05) · paper: [PAPER.md](PAPER.md) · DOI: [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500)
+**Data built from real numbers only recover a quantum system's split into parts up to exactly one mirror image, the twin, which we build explicitly; we prove nothing else is missed for every admissible two-qubit world and almost every three-qubit world.**
+
+[![DOI 10.5281/zenodo.24868500](brand/doi.svg)](https://doi.org/10.5281/zenodo.24868500) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
+
+Moki & Julio · 2026 · version 1.0 (released 2026-12-05)
+
+**Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **DOI** [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500)
 
 ## In plain words
 
@@ -52,6 +58,7 @@ qubit-qutrit worlds, log scale. Time-blind data: at most 2.5e-14 (rounding noise
 
 - PAPER.md, README.md: the paper and this file. paper.pdf: the same paper typeset (16 pages), made from PAPER.md by
   tools/make_pdf.py (Markdown and KaTeX printed to PDF in a headless browser; text unchanged).
+- brand/: the three badges at the top of this file (DOI, licence, lab map).
 - SCORECARD.md, SCORECARD.svg: every sealed test the paper relies on, with its verdict, written from the seal ledger.
 - figures/: make_figures.py (draws both figures from shipped result files), the SVGs and CAPTIONS.md.
 - tools/: check_pins.py (checks every pin and MANIFEST.sha256), make_manifest.py, canon.py (compares a re-run log or
