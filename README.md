@@ -4,12 +4,17 @@
 
 ## In plain words
 
-A quantum world is an energy operator H and a state psi; nothing in that pair says how the world is cut into parts.
-If you probe it only with "time-blind" test states (real-number recipes, which cannot tell a film run forwards from
-the same film run backwards), you can never tell the true cut from a mirror-image cut, the *twin*, which is the same
-world with the film run backwards. For two qubits, and for almost every three-qubit world (computer-assisted), that is
-the only thing you miss: you recover the parts except for this one exchange. The mirror is an explicit matrix,
-W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...).
+Imagine you are handed a film of a dance with no label saying which way to run it. Forwards or backwards, you can
+still work out who the dancers are and who partners whom, except for one thing you can never settle: the backwards
+film is an equally good dance. Quantum systems have this puzzle one level deeper. A quantum world is just an energy
+rule H and a state psi, and nothing in that pair says where one "part" ends and the next begins. So we asked: if every
+measurement you make is *time-blind* (built from real numbers only, so it cannot tell the film forwards from
+backwards), how much of the split into parts can you recover? For the systems we could settle, the answer is:
+everything except one mirror image. Every world carries a hidden *twin*, the same world with its film reversed, and
+its exact recipe is a single matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi,
+...). We then proved that the twin is the only impostor: for every two-qubit world where the mirror is defined, and
+for almost every three-qubit world (computer-assisted), where the equations throw up 24 + 24 stray candidates per cut
+that can never team up into a third split. One extra bit, which way the film runs, removes the twin.
 
 **Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit
 fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into a third impostor.
