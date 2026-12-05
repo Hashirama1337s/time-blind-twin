@@ -180,7 +180,10 @@ def read(p):
 
 
 def readme_claim(readme):
-    m = re.search(r"^# [^\n]+\n\s*\n\*\*([^\n]+?)\*\*\s*\n", readme, re.M)
+    m = re.search(r"^# [^\n]+\n\s*\n\*\*((?:(?!\n\s*\n).)+?)\*\*\s*\n", readme, re.M | re.S)
+    # a bold paragraph directly under the title, never crossing a blank line; the author line is not a claim (12-05)
+    if m and m.group(1).lstrip().startswith("Moki & Julio"):
+        return None
     return " ".join(m.group(1).split()) if m else None
 
 
