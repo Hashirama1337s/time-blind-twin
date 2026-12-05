@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this result, these proofs or these tools, please cite them as below. Text and figures: CC BY 4.0. Code (code/, tools/, figures/make_figures.py, scrub.py): MIT."
 title: "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
 authors:
-  - name: "Moki & Julio (AI-assisted)"
+  - name: "Moki & Julio"
 version: "1.0"
 doi: "10.5281/zenodo.24868500"
 license: CC-BY-4.0

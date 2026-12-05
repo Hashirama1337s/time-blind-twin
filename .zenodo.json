@@ -4,10 +4,10 @@
   "title": "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits",
   "creators": [
     {
-      "name": "Moki & Julio (AI-assisted)"
+      "name": "Moki & Julio"
     }
   ],
-  "description": "<p><strong>In plain words.</strong> A quantum world is an energy operator H and a state psi; nothing in that pair says how the world is cut into parts. If you probe it only with time-blind test states (built with real numbers only, so no reading can tell a film run forwards from the same film run backwards), you can never tell the true cut from a mirror-image cut, the twin, which is the same world with the film run backwards. For two qubits, and for almost every three-qubit world (computer-assisted), that is the only thing you miss. The mirror is an explicit matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...).</p><p><strong>Results.</strong> (1) For an admissible pair (H, psi) there is exactly one antiunitary theta commuting with H and fixing psi; W = C theta = conj(B) B^-1 is a symmetric unitary, and the twin split reproduces every conjugation-even reading (every reduced spectrum, every purity) of every real-coefficient snapshot R(H) psi, while reading the history psi(s) backwards. The existence of a transposed dual is known (Cotler, Penington and Ranard; Soulas, Franzmann and Di Biagio, footnote 7); we make it explicit in the state-assisted setting and show that time-blind data never remove it. (2) The twin is trivial exactly when a local antiunitary (times a permutation of equal-dimension sites) fixes (H, psi). (3) Two qubits: real-snapshot purities fix the split up to the twin for every admissible world. (4) Generic three-qubit worlds (main new result; proved, computer-assisted): outside a proper Zariski-closed set of twin matrices, real-snapshot single-qubit purities determine the split up to its twin and nothing else; the proof reduces to exact computations at one Gaussian-integer world, certified mod a prime of Z[i] with Singular and transferred to characteristic zero, and one explicit world is proved twin-only on its own. (5) The stray solutions at a 2 x d cut are counted by an intersection number 2d(d-1) (with multiplicity, under stated hypotheses); exact counts at d = 3..6 agree.</p><p><strong>Not claimed.</strong> No equations for the exceptional three-qubit worlds; nothing beyond three qubits; twin-only at two qutrits from purities alone is open; the general-d count is a conjecture; the three-qubit proof trusts Singular's standard bases (one of 168 charts was independently re-implemented). Two results rest on a classical linear-preserver theorem we did not consult in the original and are labelled conditional. Conjugation-odd (handed) readings do see the twin from three parties on.</p><p><strong>Checks.</strong> Five pre-registered (sealed) tests, all listed with their verdicts, including two FAILED ones that shaped the result; internal hostile referee rounds (internal lab checks, not external peer review); exact certificates with planted-failure controls; pinned sha256 hashes of every instrument with a ledger excerpt; a deterministic scrub script with both hashes for every shipped file; a lab-internal number checker (not shipped) that ties printed bounds to result files.</p><p><strong>Open doors.</strong> Describe the exceptional three-qubit worlds by equations. Decide whether purities alone fix a two-qutrit split up to the twin, where the three-qubit argument breaks (we are working on this). Prove that the stray count is exactly 2d(d-1) for every d. Test whether the twin is the only impostor for four or more qubits. Find how fast a world with real amplitudes grows handedness, the other carrier of the missing bit.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
+  "description": "<p><strong>In plain words.</strong> A quantum world is an energy operator H and a state psi; nothing in that pair says how the world is cut into parts. If you probe it only with time-blind test states (built with real numbers only, so no reading can tell a film run forwards from the same film run backwards), you can never tell the true cut from a mirror-image cut, the twin, which is the same world with the film run backwards. For two qubits, and for almost every three-qubit world, that is the only thing you miss. The mirror is an explicit matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi, ...).</p><p><strong>Results.</strong> (1) For an admissible pair (H, psi) there is exactly one antiunitary theta commuting with H and fixing psi; W = C theta = conj(B) B^-1 is a symmetric unitary, and the twin split reproduces every conjugation-even reading (every reduced spectrum, every purity) of every real-coefficient snapshot R(H) psi, while reading the history psi(s) backwards. The existence of a transposed dual is known (Cotler, Penington and Ranard; Soulas, Franzmann and Di Biagio, footnote 7); we make it explicit in the state-assisted setting and show that time-blind data never remove it. (2) The twin is trivial exactly when a local antiunitary (times a permutation of equal-dimension sites) fixes (H, psi). (3) Two qubits: real-snapshot purities fix the split up to the twin for every admissible world. (4) Generic three-qubit worlds (main new result; proved): outside a proper Zariski-closed set of twin matrices, real-snapshot single-qubit purities determine the split up to its twin and nothing else; the proof reduces to exact computations at one Gaussian-integer world, certified mod a prime of Z[i] with Singular and transferred to characteristic zero, and one explicit world is proved twin-only on its own. (5) The stray solutions at a 2 x d cut are counted by an intersection number 2d(d-1) (with multiplicity, under stated hypotheses); exact counts at d = 3..6 agree.</p><p><strong>Not claimed.</strong> No equations for the exceptional three-qubit worlds; nothing beyond three qubits; twin-only at two qutrits from purities alone is open; the general-d count is a conjecture; the three-qubit proof trusts Singular's standard bases (one of 168 charts was independently re-implemented). Two results rest on a classical linear-preserver theorem we did not consult in the original and are labelled conditional. Conjugation-odd (handed) readings do see the twin from three parties on.</p><p><strong>Checks.</strong> Five pre-registered (sealed) tests, all listed with their verdicts, including two FAILED ones that shaped the result; internal hostile referee rounds (internal lab checks, not external peer review); exact certificates with planted-failure controls; pinned sha256 hashes of every instrument with a ledger excerpt; a deterministic scrub script with both hashes for every shipped file; a lab-internal number checker (not shipped) that ties printed bounds to result files.</p><p><strong>Open doors.</strong> Describe the exceptional three-qubit worlds by equations. Decide whether purities alone fix a two-qutrit split up to the twin, where the three-qubit argument breaks (we are working on this). Prove that the stray count is exactly 2d(d-1) for every d. Test whether the twin is the only impostor for four or more qubits. Find how fast a world with real amplitudes grows handedness, the other carrier of the missing bit.</p><p>Prepared with AI assistance; what was checked, and by what, is stated above.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
   "version": "1.0",
@@ -30,26 +30,122 @@
     "intersection number"
   ],
   "related_identifiers": [
-    {"relation": "references", "identifier": "arXiv:1702.06142", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2512.07468", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2102.08620", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2603.07674", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2401.01793", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1404.1304", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2407.03866", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2205.02956", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2512.13437", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1709.08836", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1006.0150", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2412.13266", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2512.07160", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:2606.20472", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:0909.5152", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1005.5295", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "arXiv:1302.2385", "scheme": "arxiv"},
-    {"relation": "references", "identifier": "10.5281/zenodo.24519101", "scheme": "doi"},
-    {"relation": "references", "identifier": "10.5281/zenodo.24421506", "scheme": "doi"},
-    {"relation": "references", "identifier": "10.5281/zenodo.23275890", "scheme": "doi"},
-    {"relation": "references", "identifier": "10.5281/zenodo.23293218", "scheme": "doi"}
+    {
+      "identifier": "https://hashirama1337s.github.io/projects/time-blind-twin/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Hashirama1337s/time-blind-twin/tree/v1.0",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1702.06142",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2512.07468",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2102.08620",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2603.07674",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2401.01793",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1404.1304",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2407.03866",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2205.02956",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2512.13437",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1709.08836",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1006.0150",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2412.13266",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2512.07160",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:2606.20472",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:0909.5152",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1005.5295",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "arXiv:1302.2385",
+      "scheme": "arxiv"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24519101",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.24421506",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.23275890",
+      "scheme": "doi"
+    },
+    {
+      "relation": "references",
+      "identifier": "10.5281/zenodo.23293218",
+      "scheme": "doi"
+    }
   ]
 }
