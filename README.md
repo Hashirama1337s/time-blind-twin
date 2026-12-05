@@ -19,7 +19,7 @@ backwards), how much of the split into parts can you recover? For the systems we
 everything except one mirror image. Every world carries a hidden *twin*, the same world with its film reversed, and
 its exact recipe is a single matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi,
 ...). We then proved that the twin is the only impostor: for every two-qubit world where the mirror is defined, and
-for almost every three-qubit world (computer-assisted), where the equations throw up 24 + 24 stray candidates per cut
+for almost every three-qubit world, where the equations throw up 24 + 24 stray candidates per cut
 that can never team up into a third split. One extra bit, which way the film runs, removes the twin.
 
 **Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit
