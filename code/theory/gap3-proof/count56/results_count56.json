@@ -1,0 +1,19 @@
+{
+  "bar": "BAR-COUNT56.md seal eecb132a19",
+  "instrument": "count56_sing.py sha256 73ce3087cd25d86068a029eeb004d244c48703384224f7aa6b4ee026e5b18927 (Singular port of referee/count2d.py bb3468b368...)",
+  "prime": 32003,
+  "second_prime_used": false,
+  "runs": [
+    {"d": 5, "seed": 2, "completed": true, "count": 40, "reduced": true, "seconds": 0.3},
+    {"d": 5, "seed": 3, "completed": true, "count": 40, "reduced": true, "seconds": 0.5},
+    {"d": 5, "seed": 4, "completed": true, "count": 40, "reduced": true, "seconds": 0.3},
+    {"d": 6, "seed": 1, "completed": true, "count": 60, "reduced": true, "seconds": 0.6},
+    {"d": 6, "seed": 2, "completed": true, "count": 60, "reduced": true, "seconds": 0.5},
+    {"d": 6, "seed": 3, "completed": true, "count": 60, "reduced": true, "seconds": 0.7}
+  ],
+  "K1": [
+    {"d": 3, "seed": 7, "count": 12, "reduced": true},
+    {"d": 4, "seed": 8, "count": 24, "reduced": true}
+  ],
+  "N1": {"zero_dim": true, "count": 0, "note": "planted W (count2d generator seed 9, blk(0,1)=blk(1,0)=0), d=4: standard basis is the unit ideal (Singular dim -1), i.e. no solutions in the chart; reported as zero_dim=true, count=0 (the conservative encoding; it passes on count != 24, not on positive dimension)"}
+}

@@ -1,0 +1,11 @@
+{"sys": "2x3", "seed": 6101, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 7.5, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6101, "site": 0, "p": 1073741857, "done": true, "err": "", "seconds": 0.6, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6102, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.4, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6102, "site": 0, "p": 1073741857, "done": true, "err": "", "seconds": 0.5, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6103, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.4, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6103, "site": 0, "p": 1073741857, "done": true, "err": "", "seconds": 0.4, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6104, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.5, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6104, "site": 0, "p": 1073741857, "done": true, "err": "", "seconds": 0.4, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6105, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.5, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+{"sys": "2x3", "seed": 6105, "site": 0, "p": 1073741857, "done": true, "err": "", "seconds": 0.3, "n_C1": 12, "mult_C1": 12, "simple_C1": true, "nrows_C1": 12, "n_C2": 12, "mult_C2": 12, "simple_C2": true, "nrows_C2": 12}
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap

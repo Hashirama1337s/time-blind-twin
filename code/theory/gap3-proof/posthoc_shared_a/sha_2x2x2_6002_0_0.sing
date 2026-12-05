@@ -1,0 +1,321 @@
+LIB "primdec.lib"; LIB "elim.lib"; option(redSB);
+ring R = 1073741833,(g,t,r(1..4)),dp;
+int i; ideal Z; ideal ND; ideal Is; int n; int nr; ideal E; poly fe; poly FA; int nsol; int dist; int dist2;
+matrix rr[4][1]; for(i=1;i<=4;i++){rr[i,1]=r(i);}
+matrix BC100[4][4] = 328717540,291678465,320385432,514518610,291678465,1053857968,963435817,1065448240,320385432,963435817,812214288,387422398,514518610,1065448240,387422398,578514437;
+matrix BC101[4][4] = 250598639,221291375,409699635,35438787,601889045,985748687,194301769,110560410,874057093,755360199,67115664,750051875,265802150,929856238,73304445,67235798;
+matrix BC110[4][4] = 250598639,601889045,874057093,265802150,221291375,985748687,755360199,929856238,409699635,194301769,67115664,73304445,35438787,110560410,750051875,67235798;
+matrix BC111[4][4] = 228179539,463390789,428108776,846824673,463390789,94021513,57994798,744070173,428108776,57994798,477772887,840804695,846824673,744070173,840804695,55268606;
+FA = 1; nsol = 0;
+matrix P0 = g*BC100 - BC101; matrix P1 = g*BC110 - BC111; matrix Q0 = BC100; matrix Q1 = BC110; ideal gc = 0;
+matrix A = transpose(rr)*(P0 - t*P1); matrix f = transpose(rr)*(Q0 - t*Q1)*rr; ideal tc = 0;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A F 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A F 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A F 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A F 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+matrix A = transpose(rr)*P1; matrix f = transpose(rr)*Q1*rr; ideal tc = t;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A I 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A I 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A I 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 A I 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+if (deg(FA) > 0) {dist = deg(FA) - deg(gcd(FA, diff(FA, g))); dist2 = deg(FA*FA) - deg(gcd(FA*FA, diff(FA*FA, g)));} else {dist = 0; dist2 = 0;}
+print("SHA C1 A nsol " + string(nsol) + " degFA " + string(deg(FA)) + " dist " + string(dist) + " SQOK " + string(dist == dist2));
+kill P0, P1, Q0, Q1, gc;
+FA = 1; nsol = 0;
+matrix P0 = BC100; matrix P1 = BC110; matrix Q0 = BC101; matrix Q1 = BC111; ideal gc = g;
+matrix A = transpose(rr)*(P0 - t*P1); matrix f = transpose(rr)*(Q0 - t*Q1)*rr; ideal tc = 0;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B F 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B F 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B F 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B F 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+matrix A = transpose(rr)*P1; matrix f = transpose(rr)*Q1*rr; ideal tc = t;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B I 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B I 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B I 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C1 B I 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+if (deg(FA) > 0) {dist = deg(FA) - deg(gcd(FA, diff(FA, g))); dist2 = deg(FA*FA) - deg(gcd(FA*FA, diff(FA*FA, g)));} else {dist = 0; dist2 = 0;}
+print("SHA C1 B nsol " + string(nsol) + " degFA " + string(deg(FA)) + " dist " + string(dist) + " SQOK " + string(dist == dist2));
+kill P0, P1, Q0, Q1, gc;
+matrix BC200[4][4] = 880223841,340786421,19293915,843099418,340786421,708083147,857043619,482565103,19293915,857043619,79512271,751833750,843099418,482565103,751833750,35456634;
+matrix BC201[4][4] = 1021742497,576747446,1022468849,605375812,22463331,125663056,733295820,644772916,479956175,780804986,370487680,587887408,93374429,732980952,1059153834,603587904;
+matrix BC210[4][4] = 1021742497,22463331,479956175,93374429,576747446,125663056,780804986,732980952,1022468849,733295820,370487680,1059153834,605375812,644772916,587887408,603587904;
+matrix BC211[4][4] = 96491661,1030055029,758812881,372586983,1030055029,630217210,267986551,531840470,758812881,267986551,613895603,719838699,372586983,531840470,719838699,915142717;
+FA = 1; nsol = 0;
+matrix P0 = g*BC200 - BC201; matrix P1 = g*BC210 - BC211; matrix Q0 = BC200; matrix Q1 = BC210; ideal gc = 0;
+matrix A = transpose(rr)*(P0 - t*P1); matrix f = transpose(rr)*(Q0 - t*Q1)*rr; ideal tc = 0;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A F 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A F 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A F 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A F 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+matrix A = transpose(rr)*P1; matrix f = transpose(rr)*Q1*rr; ideal tc = t;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A I 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A I 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A I 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 A I 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+if (deg(FA) > 0) {dist = deg(FA) - deg(gcd(FA, diff(FA, g))); dist2 = deg(FA*FA) - deg(gcd(FA*FA, diff(FA*FA, g)));} else {dist = 0; dist2 = 0;}
+print("SHA C2 A nsol " + string(nsol) + " degFA " + string(deg(FA)) + " dist " + string(dist) + " SQOK " + string(dist == dist2));
+kill P0, P1, Q0, Q1, gc;
+FA = 1; nsol = 0;
+matrix P0 = BC200; matrix P1 = BC210; matrix Q0 = BC201; matrix Q1 = BC211; ideal gc = g;
+matrix A = transpose(rr)*(P0 - t*P1); matrix f = transpose(rr)*(Q0 - t*Q1)*rr; ideal tc = 0;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B F 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B F 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B F 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B F 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+matrix A = transpose(rr)*P1; matrix f = transpose(rr)*Q1*rr; ideal tc = t;
+matrix rp0 = transpose(rr)*P0; matrix rp1 = transpose(rr)*P1;
+ND = 0; for(i=1;i<=4;i++){ND = ND, rp0[1,i], rp1[1,i];}
+Z = gc + tc + ideal(f[1,1]) + ideal(r(1)-1); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B I 0 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(2)-1); Z = Z + ideal(r(1)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B I 1 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(3)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B I 2 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+Z = gc + tc + ideal(f[1,1]) + ideal(r(4)-1); Z = Z + ideal(r(1)); Z = Z + ideal(r(2)); Z = Z + ideal(r(3)); for(i=1;i<=4;i++){Z = Z, A[1,i];}
+Is = std(sat(std(Z), ND));
+if (Is[1]==1) {n = 0; nr = 0; int simp = 1; fe = 1;} else {
+  n = vdim(Is); ideal SJ = std(Is + minor(jacob(Z),6)); int simp = (SJ[1]==1); if (simp) {nr = n;} else {nr = -1;} kill SJ;
+  E = std(eliminate(Is, t*r(1)*r(2)*r(3)*r(4))); fe = E[1];}
+FA = FA*fe; nsol = nsol + n;
+print("SUB C2 B I 3 " + string(n) + " " + string(nr) + " " + string(simp) + " degfe " + string(deg(fe)) + " ngen " + string(size(E)));
+kill simp; E = 0;
+kill A, f, tc, rp0, rp1;
+if (deg(FA) > 0) {dist = deg(FA) - deg(gcd(FA, diff(FA, g))); dist2 = deg(FA*FA) - deg(gcd(FA*FA, diff(FA*FA, g)));} else {dist = 0; dist2 = 0;}
+print("SHA C2 B nsol " + string(nsol) + " degFA " + string(deg(FA)) + " dist " + string(dist) + " SQOK " + string(dist == dist2));
+kill P0, P1, Q0, Q1, gc;
+print("DONE"); quit;

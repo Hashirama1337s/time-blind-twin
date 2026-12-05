@@ -1,0 +1,11 @@
+singular sec 57.5 
+DP dim 0 vdim 116
+LEX vdim 116 shape_kbase 0
+Traceback (most recent call last):
+  File "theory\gap3-proof\referee2\r2_chartA.py", line 225, in <module>
+    main()
+  File "theory\gap3-proof\referee2\r2_chartA.py", line 177, in main
+    assert "shape_kbase 1" in lines[1], "not in shape position"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: not in shape position
+memcap: exit 1, peak 0.40 GB of 3.00 GB cap

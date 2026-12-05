@@ -1,0 +1,6 @@
+P1 HOLDS (d=5: 3/3)
+P2 HOLDS (d=6: 3/3)
+K1 PASS
+N1 PASS
+CONTROLS PASS
+memcap: exit 0, peak 0.01 GB of 1.00 GB cap

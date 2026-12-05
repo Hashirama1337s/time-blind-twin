@@ -1,0 +1,57 @@
+== cut 0
+NGENS 74
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+VZERO 0 try 1 vdim 0
+EUNIT 0 try 1 one 1 zeros 0
+VZERO 0 try 2 vdim 0
+EUNIT 0 try 2 one 1 zeros 0
+EUNITALL 0 one 1
+ZCHART 1 dim -1 vdim 0 one 1 sec 0
+ZCHART 2 dim -1 vdim 0 one 1 sec 0
+ZCHART 3 dim -1 vdim 0 one 1 sec 0
+ZCHART 4 dim -1 vdim 0 one 1 sec 0
+ZCHART 5 dim -1 vdim 0 one 1 sec 0
+ZCHART 6 dim -1 vdim 0 one 1 sec 0
+ZCHART 7 dim -1 vdim 0 one 1 sec 0
+DONE
+seconds 7.4
+memcap: exit 0, peak 0.41 GB of 6.00 GB cap
+== cut 1
+NGENS 74
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+VZERO 0 try 1 vdim 0
+EUNIT 0 try 1 one 1 zeros 0
+VZERO 0 try 2 vdim 0
+EUNIT 0 try 2 one 1 zeros 0
+EUNITALL 0 one 1
+ZCHART 1 dim -1 vdim 0 one 1 sec 0
+ZCHART 2 dim -1 vdim 0 one 1 sec 0
+ZCHART 3 dim -1 vdim 0 one 1 sec 0
+ZCHART 4 dim -1 vdim 0 one 1 sec 0
+ZCHART 5 dim -1 vdim 0 one 1 sec 0
+ZCHART 6 dim -1 vdim 0 one 1 sec 0
+ZCHART 7 dim -1 vdim 0 one 1 sec 0
+DONE
+seconds 1.1
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+== cut 2
+NGENS 74
+ZCHART 0 dim 0 vdim 24 one 0 sec 0
+RANK2 0 one 1
+VZERO 0 try 1 vdim 0
+EUNIT 0 try 1 one 1 zeros 0
+VZERO 0 try 2 vdim 0
+EUNIT 0 try 2 one 1 zeros 0
+EUNITALL 0 one 1
+ZCHART 1 dim -1 vdim 0 one 1 sec 0
+ZCHART 2 dim -1 vdim 0 one 1 sec 0
+ZCHART 3 dim -1 vdim 0 one 1 sec 0
+ZCHART 4 dim -1 vdim 0 one 1 sec 0
+ZCHART 5 dim -1 vdim 0 one 1 sec 0
+ZCHART 6 dim -1 vdim 0 one 1 sec 0
+ZCHART 7 dim -1 vdim 0 one 1 sec 0
+DONE
+seconds 0.6
+memcap: exit 0, peak 0.41 GB of 6.00 GB cap

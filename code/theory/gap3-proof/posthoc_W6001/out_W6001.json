@@ -1,0 +1,28 @@
+{
+ "1073741833": {
+  "seed": 6001,
+  "p": 1073741833,
+  "cache": "theory/gap3-proof/sing/W_6001_1073741833.json",
+  "cache_sha": "7600edbffa",
+  "n": 8,
+  "entries": 64,
+  "mismatches": 0,
+  "first_mismatches": [],
+  "fresh_symmetric": true,
+  "seconds": 0.0,
+  "verdict": "EXACT MATCH"
+ },
+ "1073741857": {
+  "seed": 6001,
+  "p": 1073741857,
+  "cache": "theory/gap3-proof/sing/W_6001_1073741857.json",
+  "cache_sha": "23048cb15d",
+  "n": 8,
+  "entries": 64,
+  "mismatches": 0,
+  "first_mismatches": [],
+  "fresh_symmetric": true,
+  "seconds": 0.0,
+  "verdict": "EXACT MATCH"
+ }
+}

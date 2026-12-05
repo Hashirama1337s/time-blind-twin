@@ -1,0 +1,152 @@
+6001 1073741833 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6001 1073741833 1 {"singular_s": 0.9, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6001 1073741833 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6001 1073741857 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6001 1073741857 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6001 1073741857 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741833 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741833 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741833 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741857 0 {"singular_s": 0.9, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741857 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6002 1073741857 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741833 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741833 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741833 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741857 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741857 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6003 1073741857 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741833 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741833 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741833 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741857 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741857 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6004 1073741857 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741833 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741833 1 {"singular_s": 1.1, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741833 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741857 0 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741857 1 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+6005 1073741857 2 {"singular_s": 1.0, "err": "", "charts": 70, "empty": 68, "passed": 2, "failed": 0, "disjoint": 70, "ctrl": {"Tpiece": "ZERO", "Qpiece": "NONZERO", "random": "NONZERO"}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece NONZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 18
+DONE K3
+memcap: exit 0, peak 0.42 GB of 8.00 GB cap

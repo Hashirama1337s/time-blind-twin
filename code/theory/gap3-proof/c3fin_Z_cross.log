@@ -1,0 +1,30 @@
+== cut 0 pi 1 W
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE
+== cut 0 pi 0 Winv
+ZCHART 0 dim 0 vdim 24 one 0 sec 0
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE
+== cut 1 pi 1 W
+ZCHART 0 dim 0 vdim 24 one 0 sec 0
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE
+== cut 1 pi 0 Winv
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE
+== cut 2 pi 1 W
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE
+== cut 2 pi 0 Winv
+ZCHART 0 dim 0 vdim 24 one 0 sec 1
+RANK2 0 one 1
+EUNITALL 0 one 1
+DONE

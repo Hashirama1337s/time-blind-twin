@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="194" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="760" height="194" rx="10" fill="#1c2026" stroke="#2f353d"/>
+<text x="16" y="26" font-size="16" font-weight="600" fill="#e8edf2">Scorecard: sealed tests behind this paper</text>
+<rect x="16" y="44" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="61" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="61" font-size="13" fill="#e8edf2">SNAP: bar-snap.md, verdict_snap.py</text>
+<rect x="16" y="74" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="91" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="91" font-size="13" fill="#e8edf2">MIRROR: bar-mirror.md, verdict_mirror.py</text>
+<rect x="16" y="104" width="86" height="24" rx="12" fill="#3a1a1a"/>
+<text x="59" y="121" font-size="12" font-weight="700" fill="#ff6b6b" text-anchor="middle">FAILED</text>
+<text x="116" y="121" font-size="13" fill="#e8edf2">GAP3: bar-gap3.md, verdict_gap3.py</text>
+<rect x="16" y="134" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="151" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="151" font-size="13" fill="#e8edf2">C3FIN: bar-c3fin.md, verdict_c3fin.py</text>
+<rect x="16" y="164" width="86" height="24" rx="12" fill="#12301c"/>
+<text x="59" y="181" font-size="12" font-weight="700" fill="#39ff14" text-anchor="middle">HOLD</text>
+<text x="116" y="181" font-size="13" fill="#e8edf2">COUNT56: bar-count56.md, verdict_count56.py</text>
+</svg>

@@ -1,0 +1,20 @@
+NGENS 74
+ZCHART 0 dim 1 vdim -1 one 0 sec 1
+RANK2 0 one 0
+ZCHART 1 dim -1 vdim 0 one 1 sec 0
+ZCHART 2 dim -1 vdim 0 one 1 sec 0
+ZCHART 3 dim -1 vdim 0 one 1 sec 0
+ZCHART 4 dim 0 vdim 3 one 0 sec 0
+RANK2 4 one 0
+VZERO 4 try 1 vdim 1
+EUNIT 4 try 1 one 0 zeros 3
+VZERO 4 try 2 vdim 1
+EUNIT 4 try 2 one 0 zeros 3
+EUNITALL 4 one 0
+ZCHART 5 dim -1 vdim 0 one 1 sec 0
+ZCHART 6 dim -1 vdim 0 one 1 sec 0
+ZCHART 7 dim -1 vdim 0 one 1 sec 0
+DONE
+
+
+seconds 1.4

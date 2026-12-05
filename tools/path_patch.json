@@ -1,0 +1,5 @@
+{
+ "note": "No reversible path placeholders are used in this release: the shipped copies were made by the one-way scrub.py (see HASHES.md and PATCHES.md).",
+ "table": [],
+ "files": {}
+}

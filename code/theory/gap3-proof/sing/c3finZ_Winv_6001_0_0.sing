@@ -1,0 +1,221 @@
+LIB "matrix.lib";
+ring R = 1073741833,(z(1..8)),dp; option(redSB); int i; int m; int t0;
+matrix Wsr[8][8] = 869459184,368527454,928137028,919792217,770659474,873832753,614342002,1063397680,368527454,548329705,759320985,431349544,438180687,590409949,488175439,713013452,928137028,759320985,583464029,654333938,162497921,168619755,158648152,896915999,919792217,431349544,654333938,98260879,678340784,765262741,516601139,697309313,770659474,438180687,162497921,678340784,554798822,177415973,947416254,531228966,873832753,590409949,168619755,765262741,177415973,880326933,948340367,901497599,614342002,488175439,158648152,516601139,947416254,948340367,732776861,622583047,1063397680,713013452,896915999,697309313,531228966,901497599,622583047,165260187;
+proc Mof(matrix u){matrix A[2][4]; int t; for(t=1;t<=4;t++){A[1,t]=u[t,1]; A[2,t]=u[4+t,1];} return(A);}
+proc Nf(matrix u, matrix v){return(Mof(u)*transpose(Mof(Wsr*v)));}
+proc Bf(matrix u, matrix v){return(Nf(u,v)+Nf(v,u));}
+system("--ticks-per-sec", 1);
+matrix zz[8][1]; for(i=1;i<=8;i++){zz[i,1]=z(i);}
+matrix Bz[4][8]; matrix em[8][1]; matrix Bm;
+for(m=1;m<=8;m++){em = 0; em[m,1] = 1; Bm = Bf(zz, em); Bz[1,m]=Bm[1,1]; Bz[2,m]=Bm[1,2]; Bz[3,m]=Bm[2,1]; Bz[4,m]=Bm[2,2];}
+ideal I0 = ideal(Nf(zz,zz)) + minor(Bz, 4);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "NGENS " + string(size(I0)));
+list Gm; list Ps;
+matrix G1[3][4] = 5322687,695224239,976967769,510003293,906165463,991008029,348820683,1043031721,37644087,826101801,616570528,817864794;
+matrix P1[8][4] = 647221909,824187803,30490741,717045042,497512842,616263161,838109142,374778180,801155888,827296990,221088704,773575688,164902419,289675773,263009599,756955710,105031421,552395850,693534152,109859912,88464574,165183174,283932962,350353314,189746103,890132986,446086955,668502095,622273453,487959354,773467036,355003404;
+Gm = insert(Gm, G1, size(Gm)); Ps = insert(Ps, P1, size(Ps));
+matrix G2[3][4] = 962132741,990191103,52795288,1019626537,656681622,467153959,825519617,455533146,339503448,314285910,106402621,251908369;
+matrix P2[8][4] = 875748118,653116141,197389867,316607256,818379886,190194574,114204569,1070142019,1040876870,332870783,649253912,708071469,57979212,732701369,467039250,255692272,509273189,524219705,353882226,423623359,532360566,878813739,334822378,582575972,942222291,433207547,99996227,122042694,557143742,384762177,554698887,616774285;
+Gm = insert(Gm, G2, size(Gm)); Ps = insert(Ps, P2, size(Ps));
+ideal CH = z(1)-1;
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 0 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 0 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 0 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 0 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 0 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(2)-1, z(1);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 1 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 1 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 1 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 1 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 1 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(3)-1, z(1), z(2);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 2 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 2 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 2 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 2 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 2 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(4)-1, z(1), z(2), z(3);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 3 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 3 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 3 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 3 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 3 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(5)-1, z(1), z(2), z(3), z(4);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 4 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 4 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 4 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 4 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 4 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(6)-1, z(1), z(2), z(3), z(4), z(5);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 5 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 5 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 5 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 5 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 5 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(7)-1, z(1), z(2), z(3), z(4), z(5), z(6);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 6 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 6 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 6 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 6 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 6 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+ideal CH = z(8)-1, z(1), z(2), z(3), z(4), z(5), z(6), z(7);
+t0 = timer; ideal S = std(I0 + CH);
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "ZCHART 7 dim " + string(dim(S)) + " vdim " + string(vdim(S)) + " one " + string(S[1]==1) + " sec " + string(timer - t0));
+if (S[1] != 1) {
+  ideal S2 = std(S + minor(Bz, 3));
+  write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "RANK2 7 one " + string(S2[1]==1));
+  if (dim(S) == 0) { ideal SE = S;
+    for (int tr = 1; tr <= 2; tr++) {
+      matrix CP[3][4] = reduce(Gm[tr]*Bz*Ps[tr], S); matrix sv[4][1]; int q;
+      sv[1,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(2,3,4))), S);
+      sv[2,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,3,4))), S);
+      sv[3,1] = 1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,4))), S);
+      sv[4,1] = -1*reduce(det(submat(CP,intvec(1,2,3),intvec(1,2,3))), S);
+      ideal Iv0 = std(S + ideal(reduce(Ps[tr]*sv, S)));
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "VZERO 7 try " + string(tr) + " vdim " + string(vdim(Iv0))); kill Iv0;
+      matrix vv = Ps[tr]*sv; vv = reduce(vv, S); matrix Nv = reduce(Nf(vv,vv), S);
+      poly Ev = reduce(Nv[1,1]*Nv[2,2]-Nv[1,2]*Nv[2,1], S); SE = SE + Ev;
+      ideal SEt = std(S + Ev);
+      write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNIT 7 try " + string(tr) + " one " + string(SEt[1]==1) + " zeros " + string(vdim(SEt)));
+      kill CP, sv, q, vv, Nv, Ev, SEt; }
+    SE = std(SE);
+    write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "EUNITALL 7 one " + string(SE[1]==1));
+    kill SE, tr; }
+  kill S2; }
+kill CH, S;
+write(":a theory/gap3-proof/sing/c3finZ_Winv_6001_0_0.prog", "DONE");
+print("DONE"); quit;

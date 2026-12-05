@@ -1,0 +1,9 @@
+monomial evaluation matrix rank 35 (must be 35)
+control: T-curve direction Phi = I in kernel: True
+rank at a = inf: 15 (target 15)
+rank at s = 1, 2, 3: [15, 15, 15]
+compression 0: degree 30, verified on 14 extra points: True
+compression 1: degree 30, verified on 14 extra points: True
+gcd degree 0
+VERDICT REDUCED (tangent dim 1 along the whole T-curve)
+memcap: exit 0, peak 0.40 GB of 2.00 GB cap

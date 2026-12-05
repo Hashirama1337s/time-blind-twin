@@ -1,0 +1,130 @@
+{
+"P1": [
+{
+"cut": 0,
+"check": "A",
+"completed": true,
+"empty": true
+},
+{
+"cut": 0,
+"check": "Ar",
+"completed": true,
+"empty": true
+},
+{
+"cut": 0,
+"check": "Ba",
+"completed": true,
+"empty": true
+},
+{
+"cut": 0,
+"check": "Bb",
+"completed": true,
+"empty": true
+},
+{
+"cut": 1,
+"check": "A",
+"completed": true,
+"empty": true
+},
+{
+"cut": 1,
+"check": "Ar",
+"completed": true,
+"empty": true
+},
+{
+"cut": 1,
+"check": "Ba",
+"completed": true,
+"empty": true
+},
+{
+"cut": 1,
+"check": "Bb",
+"completed": true,
+"empty": true
+},
+{
+"cut": 2,
+"check": "A",
+"completed": true,
+"empty": true
+},
+{
+"cut": 2,
+"check": "Ar",
+"completed": true,
+"empty": true
+},
+{
+"cut": 2,
+"check": "Ba",
+"completed": true,
+"empty": true
+},
+{
+"cut": 2,
+"check": "Bb",
+"completed": true,
+"empty": true
+}
+],
+"P2": [
+{
+"seed": 6101,
+"count_p1": 12,
+"count_p2": 12
+},
+{
+"seed": 6102,
+"count_p1": 12,
+"count_p2": 12
+},
+{
+"seed": 6103,
+"count_p1": 12,
+"count_p2": 12
+},
+{
+"seed": 6104,
+"count_p1": 12,
+"count_p2": 12
+},
+{
+"seed": 6105,
+"count_p1": 12,
+"count_p2": 12
+}
+],
+"N1": [
+{
+"seed": 6001,
+"count": 24
+},
+{
+"seed": 6002,
+"count": 24
+},
+{
+"seed": 6003,
+"count": 24
+},
+{
+"seed": 6004,
+"count": 24
+},
+{
+"seed": 6005,
+"count": 24
+}
+],
+"K1": {
+"completed": true,
+"empty": false
+}
+}
+memcap: exit 0, peak 0.01 GB of 2.00 GB cap

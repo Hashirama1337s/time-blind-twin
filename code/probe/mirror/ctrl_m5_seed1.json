@@ -1,0 +1,95 @@
+{
+ "instrument_sha256": {
+  "mirrorlib.py": "8ae93ca41ab2cfefccbb5572b1e0cf82fd566a59cbde926c9e7063c6c6f96588",
+  "m5_search.py": "514173e520706dfc924d9b1e27b476f59471fd77d263c5485a901716777f5820"
+ },
+ "rows": [
+  {
+   "seed": 1,
+   "m": 12,
+   "n_classes": 2,
+   "twin_found": true,
+   "truth_found": true,
+   "n_third": 0,
+   "n_candidates": 4,
+   "n_uncertified": 0,
+   "n_certified_excluded": 2,
+   "twin_sources": [
+    "closure",
+    "multistart_m12",
+    "sweep0",
+    "sweep1"
+   ],
+   "truth_twin_sep_lower": 2.3244429161639037,
+   "multistart_converged": 14,
+   "multistart_seconds": 17.2,
+   "max_box_radius": 1e-30,
+   "max_entropy_recheck_solutions": 9.642863174619265e-10
+  },
+  {
+   "seed": 1,
+   "m": 15,
+   "n_classes": 2,
+   "twin_found": true,
+   "truth_found": true,
+   "n_third": 0,
+   "n_candidates": 4,
+   "n_uncertified": 0,
+   "n_certified_excluded": 2,
+   "twin_sources": [
+    "closure",
+    "multistart_m12",
+    "multistart_m15",
+    "sweep0",
+    "sweep1"
+   ],
+   "truth_twin_sep_lower": 2.3244429161639037,
+   "multistart_converged": 19,
+   "multistart_seconds": 16.2,
+   "max_box_radius": 1e-30,
+   "max_entropy_recheck_solutions": 9.642863174619265e-10
+  }
+ ],
+ "seed_info": [
+  {
+   "seed": 1,
+   "arms": [
+    {
+     "nloops": 4,
+     "new_loop_at": [
+      0,
+      1,
+      9,
+      19
+     ],
+     "n_sol9": 4,
+     "loop_lengths": [
+      568.0,
+      555.0,
+      555.0,
+      568.0
+     ],
+     "seconds": 197.3
+    },
+    {
+     "nloops": 4,
+     "new_loop_at": [
+      2,
+      3,
+      4,
+      13
+     ],
+     "n_sol9": 4,
+     "loop_lengths": [
+      1136.0,
+      1110.0,
+      1136.0,
+      1110.0
+     ],
+     "seconds": 121.1
+    }
+   ],
+   "seconds": 352.0
+  }
+ ]
+}

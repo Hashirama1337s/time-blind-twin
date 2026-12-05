@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this result, these proofs or these tools, please cite them as below. Text and figures: CC BY 4.0. Code (code/, tools/, figures/make_figures.py, scrub.py): MIT."
+title: "Time-blind data cannot see past a quantum split's mirror image: the hidden mirror W = conj(B)B^-1 and twin-only at two and three qubits"
+authors:
+  - name: "Moki & Julio (AI-assisted)"
+version: "1.0"
+# doi: empty until the record is deposited
+license: CC-BY-4.0
+keywords:
+  - quantum mereology
+  - tensor product structure
+  - subsystem decomposition
+  - time reversal
+  - antiunitary symmetry
+  - complex conjugation
+  - Krylov basis
+  - real-coefficient data
+  - twin-only reconstruction
+  - conjugate split retrieval
+  - three qubits
+  - computer-assisted proof
+  - Groebner basis
+  - pencil of quadrics
+  - intersection number
+abstract: >-
+  Let H be a Hermitian operator with simple spectrum on a finite tensor product Hilbert space and psi a state with
+  nonzero overlap on every eigenvector. There is a unique antiunitary theta with theta H = H theta and theta psi = psi;
+  it is complex conjugation in the Krylov basis of (H, psi), and W = C theta = conj(B) B^-1, with B the Krylov matrix,
+  is a symmetric unitary. The twin split theta(T) reproduces every conjugation-even reading, in particular every reduced
+  spectrum, of every real-coefficient snapshot R(H) psi, and reads the history psi(s) backwards. Real coefficients
+  therefore cannot separate a split from its twin; a choice of i (equivalently a time orientation) is needed. For two
+  qubits, real-coefficient purity data fix the split exactly up to the twin for every admissible world. For generic three-qubit
+  worlds, outside a proper Zariski-closed set of twin matrices (a Lebesgue-null set of worlds), real-snapshot
+  single-qubit purities determine the split up to its twin and nothing else; the proof is computer-assisted (exact
+  computations mod a prime of Z[i] at one world, transferred to characteristic zero). We also prove an intersection
+  number 2d(d-1) for the stray solutions at a 2 x d cut and give exact evidence for it as a generic count for d = 3..6.

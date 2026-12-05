@@ -1,0 +1,37 @@
+START cut=0 check=A
+NORM 5_6 n 48 defect 0 sec_sing 15.9 sec_rank 1.4 
+NORM 5_7 n 48 defect 0 sec_sing 15.6 sec_rank 1.4 
+NORM 6_7 n 48 defect 0 sec_sing 16.0 sec_rank 1.4 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=0 check=A
+START cut=0 check=Ar
+NORM 5_6 n 48 defect 0 sec_sing 16.6 sec_rank 1.1 
+NORM 5_7 n 48 defect 0 sec_sing 23.6 sec_rank 1.0 
+NORM 6_7 n 48 defect 0 sec_sing 16.5 sec_rank 1.0 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=0 check=Ar
+START cut=1 check=A
+NORM 5_6 n 48 defect 0 sec_sing 18.9 sec_rank 0.9 
+NORM 5_7 n 48 defect 0 sec_sing 17.5 sec_rank 1.4 
+NORM 6_7 n 48 defect 0 sec_sing 18.6 sec_rank 1.3 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=1 check=A
+START cut=1 check=Ar
+NORM 5_6 n 48 defect 0 sec_sing 17.0 sec_rank 1.4 
+NORM 5_7 n 48 defect 0 sec_sing 18.5 sec_rank 1.3 
+NORM 6_7 n 48 defect 0 sec_sing 18.2 sec_rank 0.9 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=1 check=Ar
+START cut=2 check=A
+NORM 5_6 n 48 defect 0 sec_sing 17.0 sec_rank 1.3 
+NORM 5_7 n 48 defect 0 sec_sing 16.8 sec_rank 1.3 
+NORM 6_7 n 48 defect 0 sec_sing 17.2 sec_rank 1.0 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=2 check=A
+START cut=2 check=Ar
+NORM 5_6 n 48 defect 0 sec_sing 18.5 sec_rank 1.8 
+NORM 5_7 n 48 defect 0 sec_sing 17.7 sec_rank 1.4 
+NORM 6_7 n 48 defect 0 sec_sing 17.4 sec_rank 1.4 
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap
+END cut=2 check=Ar
+ALLDONE

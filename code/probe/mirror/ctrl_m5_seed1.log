@@ -1,0 +1,4 @@
+{"seed": 1, "m": 12, "n_classes": 2, "twin_found": true, "truth_found": true, "n_third": 0, "n_candidates": 4, "n_uncertified": 0, "n_certified_excluded": 2, "twin_sources": ["closure", "multistart_m12", "sweep0", "sweep1"], "truth_twin_sep_lower": 2.3244429161639037, "multistart_converged": 14, "multistart_seconds": 17.2, "max_box_radius": 1e-30, "max_entropy_recheck_solutions": 9.642863174619265e-10}
+{"seed": 1, "m": 15, "n_classes": 2, "twin_found": true, "truth_found": true, "n_third": 0, "n_candidates": 4, "n_uncertified": 0, "n_certified_excluded": 2, "twin_sources": ["closure", "multistart_m12", "multistart_m15", "sweep0", "sweep1"], "truth_twin_sep_lower": 2.3244429161639037, "multistart_converged": 19, "multistart_seconds": 16.2, "max_box_radius": 1e-30, "max_entropy_recheck_solutions": 9.642863174619265e-10}
+seed 1 done 352.0 s
+memcap: exit 0, peak 0.41 GB of 8.00 GB cap

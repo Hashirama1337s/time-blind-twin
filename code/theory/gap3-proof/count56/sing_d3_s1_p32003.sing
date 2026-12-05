@@ -1,0 +1,19 @@
+ring R = 32003,(e,s,r2,r3,z),dp; option(redSB);
+matrix B00[3][3] = 4402,18651,27768,18651,8358,3863,27768,3863,15474;
+matrix B01[3][3] = 26288,25027,2067,16234,24935,14728,21351,12439,25844;
+matrix B10[3][3] = 26288,16234,21351,25027,24935,12439,2067,14728,25844;
+matrix B11[3][3] = 6879,3075,15986,3075,928,29272,15986,29272,27386;
+matrix rr[1][3] = 1,r2,r3;
+matrix P = B00 + s*B01 + e*B10 + e*s*B11; matrix Q = B01 + e*B11;
+matrix A = rr*P; matrix f = rr*Q*transpose(rr);
+ideal I = f[1,1]; int i; for(i=1;i<=3;i++){I = I, A[1,i];}
+ring R0 = 32003,(e,s,r2,r3),dp; option(redSB); ideal I0 = imap(R, I); ideal G0 = std(I0); int dm = dim(G0);
+print("RES dim " + string(dm));
+if (dm != 0) { print("RES notzerodim"); quit; }
+print("RES count " + string(vdim(G0)));
+setring R; ideal G = std(I + ideal(z - (26105*e + 30428*s + 1922*r2 + 24925*r3)));
+ring S = 32003,(e,s,r2,r3,z),lp; ideal J = fglm(R, G);
+poly u = J[1]; int okuni = (u == subst(u, e, 0, s, 0, r2, 0, r3, 0));
+int du = deg(u); ideal sq = std(ideal(u, diff(u, z))); int sqf = (deg(sq[1]) == 0);
+print("RES elim " + string(okuni) + " " + string(du) + " " + string(sqf));
+print("DONE"); quit;

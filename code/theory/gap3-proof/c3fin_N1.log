@@ -1,0 +1,6 @@
+{"sys": "2x2x2", "seed": 6001, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.6, "n_C1": 24, "mult_C1": 24, "simple_C1": true, "nrows_C1": 16, "n_C2": 24, "mult_C2": 24, "simple_C2": true, "nrows_C2": 16}
+{"sys": "2x2x2", "seed": 6002, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 0.9, "n_C1": 24, "mult_C1": 24, "simple_C1": true, "nrows_C1": 16, "n_C2": 24, "mult_C2": 24, "simple_C2": true, "nrows_C2": 16}
+{"sys": "2x2x2", "seed": 6003, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 1.0, "n_C1": 24, "mult_C1": 24, "simple_C1": true, "nrows_C1": 16, "n_C2": 24, "mult_C2": 24, "simple_C2": true, "nrows_C2": 16}
+{"sys": "2x2x2", "seed": 6004, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 1.0, "n_C1": 24, "mult_C1": 24, "simple_C1": true, "nrows_C1": 16, "n_C2": 24, "mult_C2": 24, "simple_C2": true, "nrows_C2": 16}
+{"sys": "2x2x2", "seed": 6005, "site": 0, "p": 1073741833, "done": true, "err": "", "seconds": 1.1, "n_C1": 24, "mult_C1": 24, "simple_C1": true, "nrows_C1": 16, "n_C2": 24, "mult_C2": 24, "simple_C2": true, "nrows_C2": 16}
+memcap: exit 0, peak 0.42 GB of 6.00 GB cap

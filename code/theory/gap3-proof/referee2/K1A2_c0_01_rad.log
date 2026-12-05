@@ -1,0 +1,11 @@
+singular sec 0.4 
+DP dim 13 vdim -1
+LEX vdim  shape_kbase 1
+Traceback (most recent call last):
+  File "theory\gap3-proof\referee2\r2_chartA.py", line 225, in <module>
+    main()
+  File "theory\gap3-proof\referee2\r2_chartA.py", line 188, in main
+    assert "END" in lines and f is not None and len(g) == 12
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+memcap: exit 1, peak 0.41 GB of 3.00 GB cap

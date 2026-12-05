@@ -1,0 +1,8 @@
+singular sec 48.7 
+DP dim 0 vdim 48
+LEX vdim 48 shape_kbase 1
+deg f 48 squarefree True max deg g 47
+slice residual zero mod f: True
+interp_verified True deg h 564 gcd(h mod f, f) degree 0
+VERDICT PASS (M(K) invertible at all 48 points)
+memcap: exit 0, peak 0.40 GB of 3.00 GB cap

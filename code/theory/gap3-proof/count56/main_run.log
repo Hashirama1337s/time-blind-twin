@@ -1,0 +1,18 @@
+{"d": 3, "seed": 7, "p": 32003, "planted": false, "completed": true, "seconds": 0.4, "timed_out": false, "err": "", "dim": 0, "count": 12, "elim_univariate": true, "elim_deg": 12, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 4, "seed": 8, "p": 32003, "planted": false, "completed": true, "seconds": 0.3, "timed_out": false, "err": "", "dim": 0, "count": 24, "elim_univariate": true, "elim_deg": 24, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 4, "seed": 9, "p": 32003, "planted": "planted", "completed": true, "seconds": 0.3, "timed_out": false, "err": "", "dim": -1, "zero_dim": false, "reduced": false}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 5, "seed": 2, "p": 32003, "planted": false, "completed": true, "seconds": 0.3, "timed_out": false, "err": "", "dim": 0, "count": 40, "elim_univariate": true, "elim_deg": 40, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 5, "seed": 3, "p": 32003, "planted": false, "completed": true, "seconds": 0.5, "timed_out": false, "err": "", "dim": 0, "count": 40, "elim_univariate": true, "elim_deg": 40, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 5, "seed": 4, "p": 32003, "planted": false, "completed": true, "seconds": 0.3, "timed_out": false, "err": "", "dim": 0, "count": 40, "elim_univariate": true, "elim_deg": 40, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 6, "seed": 1, "p": 32003, "planted": false, "completed": true, "seconds": 0.6, "timed_out": false, "err": "", "dim": 0, "count": 60, "elim_univariate": true, "elim_deg": 60, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 6, "seed": 2, "p": 32003, "planted": false, "completed": true, "seconds": 0.5, "timed_out": false, "err": "", "dim": 0, "count": 60, "elim_univariate": true, "elim_deg": 60, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap
+{"d": 6, "seed": 3, "p": 32003, "planted": false, "completed": true, "seconds": 0.7, "timed_out": false, "err": "", "dim": 0, "count": 60, "elim_univariate": true, "elim_deg": 60, "elim_squarefree": true, "zero_dim": true, "reduced": true}
+memcap: exit 0, peak 0.02 GB of 1.00 GB cap

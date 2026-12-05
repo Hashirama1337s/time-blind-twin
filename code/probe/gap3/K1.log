@@ -1,0 +1,32 @@
+6201 1073741833 0 {"singular_s": 5.0, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+6201 1073741857 0 {"singular_s": 0.2, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+6202 1073741833 0 {"singular_s": 0.2, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+6202 1073741857 0 {"singular_s": 0.2, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+6203 1073741833 0 {"singular_s": 0.2, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+6203 1073741857 0 {"singular_s": 0.2, "err": "", "charts": 6, "empty": 4, "passed": 2, "failed": 0, "disjoint": 6, "ctrl": {"Tpiece": "ZERO", "Qpiece": "ZERO", "random": "NONZERO"}, "reduced_T": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_T_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}, "reduced_Q_site1": {"rank_inf": 3, "target": 3, "interp_ok": true, "deg": [9, 9], "gcd_deg": 0, "reduced": true}}
+    CTRL Tpiece ZERO
+    CTRL Qpiece ZERO
+    CTRL random NONZERO
+    MAIN dim 1 ngens 15
+DONE K1
+memcap: exit 0, peak 0.42 GB of 8.00 GB cap
