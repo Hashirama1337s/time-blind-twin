@@ -50,7 +50,8 @@ qubit-qutrit worlds, log scale. Time-blind data: at most 2.5e-14 (rounding noise
 
 ## What is in this folder
 
-- PAPER.md, README.md: the paper and this file.
+- PAPER.md, README.md: the paper and this file. paper.pdf: the same paper typeset (16 pages), made from PAPER.md by
+  tools/make_pdf.py (Markdown and KaTeX printed to PDF in a headless browser; text unchanged).
 - SCORECARD.md, SCORECARD.svg: every sealed test the paper relies on, with its verdict, written from the seal ledger.
 - figures/: make_figures.py (draws both figures from shipped result files), the SVGs and CAPTIONS.md.
 - tools/: check_pins.py (checks every pin and MANIFEST.sha256), make_manifest.py, canon.py (compares a re-run log or
