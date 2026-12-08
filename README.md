@@ -40,6 +40,10 @@ exceptional three-qubit worlds, a proof for qutrit cuts, and the stray count 2d(
 | Theorem B and Corollary: twin-only under checkable conditions (G1)-(G3); world 6001 twin-only | PROVED (CERTIFIED inputs) |
 | Intersection number 2d(d-1) for stray solutions at a 2 x d cut (with multiplicity, under stated hypotheses) | PROVED; generic count CONJECTURED (exact evidence d = 3..6) |
 
+Every sealed test, failures included:
+
+![Scorecard: of five sealed tests, three held and two failed, with none void](SCORECARD.svg)
+
 ## Figures
 
 ![Stray-solution counts 12, 24, 40, 60 at d = 3 to 6 lie on the proved curve 2d(d-1)](figures/stray_count.svg)
