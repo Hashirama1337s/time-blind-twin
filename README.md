@@ -10,23 +10,54 @@ Moki & Julio · 2026 · version 1.0 (released 2026-12-05)
 
 ## In plain words
 
-Imagine you are handed a film of a dance with no label saying which way to run it. Forwards or backwards, you can
-still work out who the dancers are and who partners whom, except for one thing you can never settle: the backwards
-film is an equally good dance. Quantum systems have this puzzle one level deeper. A quantum world is just an energy
-rule H and a state psi, and nothing in that pair says where one "part" ends and the next begins. So we asked: if every
-measurement you make is *time-blind* (built from real numbers only, so it cannot tell the film forwards from
-backwards), how much of the split into parts can you recover? For the systems we could settle, the answer is:
-everything except one mirror image. Every world carries a hidden *twin*, the same world with its film reversed, and
-its exact recipe is a single matrix, W = conj(B) B^-1, built from H and psi alone (B has columns psi, H psi, H^2 psi,
-...). We then proved that the twin is the only impostor: for every two-qubit world where the mirror is defined, and
-for almost every three-qubit world, where the equations throw up 24 + 24 stray candidates per cut
-that can never team up into a third split. One extra bit, which way the film runs, removes the twin.
+**The question.** A quantum world is just an energy rule H and a state psi, and nothing in that pair says where one
+"part" (a qubit, a particle) ends and the next begins. Soulas, Franzmann and Di Biagio showed that the split into
+parts can be recovered from data built from H and psi. We ask: if every measurement you make is *time-blind* (built
+from real numbers only, so it cannot tell the film of the world run forwards from the same film run backwards), how
+much of the split can you still recover?
+
+**The analogy.** Imagine you are handed a film of a dance with no label saying which way to run it. Forwards or
+backwards, you can still work out who the dancers are and who partners whom, except for one thing you can never
+settle: the backwards film is an equally good dance. Time-blind data are that unlabelled film. Every quantum world
+carries a hidden *twin*, the same world with its film reversed, and time-blind data can never tell the true split from
+the twin's. Where the picture breaks: in a real film the dancers stay the same people either way; in a quantum world
+the reversed film usually draws the borders between the parts differently, so the twin is a genuinely different split
+(Theorem 2 says exactly when it is not).
+
+**The surprise.** We did not set out to find the twin. A sealed test predicted that ten real snapshots pin down a
+two-qubit split uniquely, and it FAILED in all 20 cases: every one kept a second candidate, which turned out to be the
+twin. That failure is how the mirror was found. Its exact recipe is a single matrix, W = conj(B) B^-1, built from H and
+psi alone (B has columns psi, H psi, H^2 psi, ...).
+
+**What nobody knew.** That a mirror-image (transposed) theory always reproduces the predictions was already known, and
+so is the principle that real-number statistics cannot see the square root of -1. What we add is the explicit twin
+built from H and psi, and the statement that it is the *only* thing time-blind data miss. As far as our search of
+arXiv, Zenodo and INSPIRE citation trails up to early December 2026 found, this is the first such "twin-only" theorem
+for a split into parts; that search is a floor, not a proof of absence.
+
+**Where we are.** PROVED: the twin is the only impostor for every two-qubit world where the mirror is defined, and for
+almost every three-qubit world. There the equations throw up 24 + 24 stray candidates per cut that can never team up
+into a third split. The three-qubit step rests on exact algebra software (Singular), and 1 of its 168 chart checks
+was replicated independently. The number of stray candidates at a 2 x d cut is PROVED to be 2d(d-1) counted with
+multiplicity, under stated hypotheses; that it is exactly that for a generic world is CONJECTURED, with exact counts for
+d = 3 to 6. Of five sealed tests, three held and two FAILED, none void. The first failure found the twin; the second
+predicted no stray candidates beyond the true and twin families at three qubits, and every world, cut and prime showed
+24 + 24.
+
+**Why it matters.** It answers exactly what a definition of "parts" built from H and psi can see when it is fed
+time-blind data: everything up to one exchange, and that exchange is time reversal. One extra bit removes the twin:
+which way the film runs (equivalently, which square root of -1 is called i). It is the counterpart, for splits into
+parts, of the "up to a mirror image" clause already known when quantum states are pinned down from statistics alone.
 
 **Magic-trick line.** Every quantum world carries a mirror built from its own energy and state; the three-qubit
 fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into a third impostor.
 
 **Ceiling line.** "Up to the twin" is the best possible: the twin always fits. Open: an explicit description of the
 exceptional three-qubit worlds, a proof for qutrit cuts, and the stray count 2d(d-1) for general d.
+
+If you want to build on this, start from code/ with `python theory/gap3-proof/referee/count2d.py 3,4`, which
+reproduces the stray counts 12 and 24; the next counts, d = 7 and 8 (the formula predicts 84 and 112), are the next step
+named under "How we would attack the next level" below.
 
 ## What is proved
 
