@@ -10,7 +10,34 @@ Moki & Julio · 2026 · version 1.0 (released 2026-12-05)
 
 **Read** [PAPER.md](PAPER.md) · **PDF** [paper.pdf](paper.pdf) · **DOI** [10.5281/zenodo.24868500](https://doi.org/10.5281/zenodo.24868500)
 
+## At a glance
+
+| | |
+|---|---|
+| **What we found** | Data built from real numbers only recover a quantum system's split into parts up to exactly one mirror image, which we build explicitly. |
+| **How sure we are** | Proved for every two-qubit world where the mirror is defined, and for almost every three-qubit world. Not yet reviewed by a human expert. |
+| **Still open** | The exceptional three-qubit worlds, and parts with three levels each. |
+
 ## In plain words
+
+**The question.** A quantum world is an energy rule and a state, and nothing in the pair says where one part ends and the next begins. Others showed that the split can be recovered from the right data. If your measurements cannot tell forwards from backwards in time, how much of the split can you still recover?
+
+**The analogy.** Imagine a film of a dance with no label saying which way to run it. You can work out who the dancers are and who partners whom. But you can never settle which way the film runs, because the backwards film is an equally good dance.
+
+**The surprise.** We did not set out to find the twin. A sealed test predicted a single answer, and it failed in all 20 cases. Every one kept a second candidate, and that candidate was the twin.
+
+**What nobody knew.** That a mirror image always fits was already known. As far as our dated search found, nobody had shown that it is the *only* thing such data miss for a split into parts.
+
+**Where we are.** Proved for two qubits and for almost all three-qubit worlds. The three-qubit step relies on algebra software, and 1 of its 168 checks was repeated independently. Of five sealed tests, three held and two failed.
+
+**Why it matters.** For two qubits, and almost always for three, it says exactly what this kind of data can see: everything except the direction of time. One extra bit settles it.
+
+**Magic-trick line.** A quantum world carries a hidden mirror twin, and for two qubits nothing else can fool time-blind data.
+
+**Ceiling line.** With time-blind data you cannot do better than "up to the twin", because the twin always fits.
+
+<details>
+<summary><b>The longer story: credits, exact numbers and every miss</b></summary>
 
 **The question.** A quantum world is just an energy rule H and a state psi, and nothing in that pair says where one
 "part" (a qubit, a particle) ends and the next begins. Soulas, Franzmann and Di Biagio showed that the split into
@@ -56,6 +83,8 @@ fingerprint hides 24 + 24 stray slices per cut, yet they can never team up into 
 
 **Ceiling line.** "Up to the twin" is the best possible: the twin always fits. Open: an explicit description of the
 exceptional three-qubit worlds, a proof for qutrit cuts, and the stray count 2d(d-1) for general d.
+
+</details>
 
 If you want to build on this, start from code/ with `python theory/gap3-proof/referee/count2d.py 3,4`, which
 reproduces the stray counts 12 and 24; the next counts, d = 7 and 8 (the formula predicts 84 and 112), are the next step
