@@ -2,6 +2,8 @@
 
 **Data built from real numbers only recover a quantum system's split into parts up to exactly one mirror image, the twin, which we build explicitly; we prove nothing else is missed for every admissible two-qubit world and almost every three-qubit world.**
 
+![The quantum mirror twin: Real-number data cannot tell a split quantum world from its mirror twin. Only one twin, two qubits, and almost all 3-qubit worlds.](brand/header.svg)
+
 [![DOI 10.5281/zenodo.24868500](brand/doi.svg)](https://doi.org/10.5281/zenodo.24868500) ![Licence: text and data CC BY 4.0, code MIT](brand/licence.svg) [![Moki & Julio lab map](brand/lab.svg)](https://github.com/Hashirama1337s)
 
 Moki & Julio · 2026 · version 1.0 (released 2026-12-05)
