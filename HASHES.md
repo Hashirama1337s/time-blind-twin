@@ -212,8 +212,8 @@ product name in one referee header, an unfinished-work marker in PROOF-SNAP.md);
 
 ## Release documents
 
-- PAPER.md: `4f68db0f79a3109291436cd6e36aac4fc1ad5c633cdf4e1f71fca28ec0589108`
-- README.md: `ae8324b186f077b45de3151179e827bb388c42a97cf3c2e9b5467050752b1c9f`
+- PAPER.md: `78edcc9f4260dfb677c9c0afac3a2aa7f859c62c699cf1dfd1a27570a0572b63`
+- README.md: `2f560e572bb9ce173e16281e212ec87a9f4bdc2c3d2225aeb9d6cf48b621e7c2`
 - brand/doi.svg, brand/licence.svg, brand/lab.svg (badges): see MANIFEST.sha256
-- paper.pdf (typeset from PAPER.md by tools/make_pdf.py): `40d808557fa9adcc8bb901545f2d3302b9468535ccd3d8731537bec6115bb623`
+- paper.pdf (typeset from PAPER.md by tools/make_pdf.py): `603e8562a744ce177f29d4f9e70b1b87f3d5ff47a0ef6dbc96ea7c39a6d2598d`
 - LEDGER-EXCERPT.md: `558e3c6959154ac604f793d4020af59313195bb2ea647825f4ae97303c853919`

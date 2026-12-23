@@ -289,7 +289,7 @@ sufficient condition at a given world is (G1)-(G3).
 
 ### 4.2 Proof outline
 
-**Step 1: a rival split must hide a curve of slices.** If t' fits, then for each cut S its "pieces"
+**Step 1: a third split must hide a curve of slices.** If t' fits, then for each cut S its "pieces"
 V'(a (x) C^4), a in P^1, form an irreducible curve inside F_S(W). Product-vector arguments then fix the label of each
 cut (product-vector lemmas of supplement theory/snap-proof/PROOF-SNAP.md, used as in theory/gap3-proof/NOTE.md, Sec. 5), (G3) excludes mixed labels, and so it suffices to
 show that **the one-dimensional part of F_S(W) is exactly the T-curve and the twin curve**.
@@ -399,7 +399,7 @@ non-reduced (positive control for the reducedness test).
 **Conjecture.** For generic symmetric W the count is 2d(d-1) for every d. The intersection number is proved for all d;
 the d x d analogues of D1-D3 are not written out or checked except through the counts at d = 3, ..., 6.
 
-Why the strays are harmless at three qubits: they are isolated points of F_S(W), and a rival split needs a curve.
+Why the strays are harmless at three qubits: they are isolated points of F_S(W), and a third split needs a curve.
 
 ---
 
@@ -607,7 +607,7 @@ no amendment was written, and the ledger settle row flags the swap.
 
 ---
 
-## 10. How we would attack the next level
+## 10. How we would take the next step
 
 **The next open question: two qutrits.** Do time-blind single-site purities fix a split of C^3 (x) C^3 up to the twin?
 The three-qubit route does not carry over: at a qutrit cut the stray slices of the purity quartic form a
@@ -632,7 +632,7 @@ d (by semicontinuity, as in Lemma SPEC, that would give the generic statement), 
 ## 11. Open doors
 
 - **Describe the exceptional three-qubit worlds.** Theorem C holds outside a set Z that comes from semicontinuity, not
-  from equations. Which worlds are the exceptions, and can a rival split actually appear there? *Status:* open as far
+  from equations. Which worlds are the exceptions, and can a third split actually appear there? *Status:* open as far
   as our dated search found (2026-12-05; arXiv, Zenodo, INSPIRE citation trails). *Start here:* the checkable
   conditions (G1)-(G3) of Section 4.1 and the scripts deg_check.py, c3fin_A2.py, c3fin_Z.py in
   theory/gap3-proof/scripts/. *Ceiling:* explicit equations for Z, or a proof that twin-only holds for every admissible

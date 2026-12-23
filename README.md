@@ -88,7 +88,7 @@ exceptional three-qubit worlds, a proof for qutrit cuts, and the stray count 2d(
 
 If you want to build on this, start from code/ with `python theory/gap3-proof/referee/count2d.py 3,4`, which
 reproduces the stray counts 12 and 24; the next counts, d = 7 and 8 (the formula predicts 84 and 112), are the next step
-named under "How we would attack the next level" below.
+named under "How we would take the next step" below.
 
 ## What is proved
 
@@ -234,7 +234,7 @@ in this release (or with the lab record named). Times are on a desktop PC.
     controls `count56_sing.py 4 9 32003 planted` (empty) and `count56_sing.py 3 1 32003 squared` (reported non-reduced).
     Score: `python theory/verdict_count56.py theory/gap3-proof/count56/results_count56.json` (P1, P2 HOLD).
 
-## How we would attack the next level
+## How we would take the next step
 
 **The next open question: two qutrits.** Do time-blind single-site purities fix a split of C^3 (x) C^3 up to the twin?
 The three-qubit route does not carry over: at a qutrit cut the stray slices of the purity quartic form a
@@ -257,7 +257,7 @@ d (by semicontinuity, as in Lemma SPEC, that would give the generic statement), 
 ## Open doors
 
 - **Describe the exceptional three-qubit worlds.** Theorem C holds outside a set Z that comes from semicontinuity, not
-  from equations. Which worlds are the exceptions, and can a rival split actually appear there? *Status:* open as far
+  from equations. Which worlds are the exceptions, and can a third split actually appear there? *Status:* open as far
   as our dated search found (2026-12-05; arXiv, Zenodo, INSPIRE citation trails). *Start here:* the checkable
   conditions (G1)-(G3) of Section 4.1 and the scripts deg_check.py, c3fin_A2.py, c3fin_Z.py in
   theory/gap3-proof/scripts/. *Ceiling:* explicit equations for Z, or a proof that twin-only holds for every admissible
